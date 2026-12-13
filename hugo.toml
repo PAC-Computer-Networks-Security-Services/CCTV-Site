@@ -1,4 +1,4 @@
-baseurl = "http://www.pacnetworksecurity.com/"
+baseurl = "https://www.pacnetworksecurity.com/"
 title = "PAC Computer Networks & Security Services"
 theme = "hugo-coder"
 languagecode = "en"
