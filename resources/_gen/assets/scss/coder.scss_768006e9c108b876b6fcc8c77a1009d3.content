@@ -11506,35 +11506,4 @@ figure {
 .chroma .w {
   color: #bbbbbb; }
 
-.splide {
-  margin: auto; }
-
-.splide__slide img {
-  width: 100%;
-  object-fit: contain; }
-
-.splide__slide p {
-  text-align: center; }
-
-/** For desktop */
-@media (min-width: 1280px) {
-  .splide-wrapper {
-    padding: 5em 0em; }
-  .splide__slide img {
-    height: 85%; } }
-
-/** For mobile / tablet */
-@media (max-width: 1279px) {
-  .splide-wrapper {
-    padding: 5em 3em; }
-  .splide__slide img {
-    height: 70%; } }
-
-/** For small mobile */
-@media (max-width: 800px) {
-  .splide-wrapper {
-    padding: 4em 0em; }
-  .splide__slide img {
-    height: 70%; } }
-
 /*# sourceMappingURL=coder.css.map */
