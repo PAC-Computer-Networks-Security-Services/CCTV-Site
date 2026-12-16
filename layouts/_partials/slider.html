@@ -1,0 +1,29 @@
+
+
+<div class="splide-wrapper">
+    <section id="camera-images" class="splide" aria-label="Splide Basic HTML Example">
+    <div class="splide__track">
+        <ul class="splide__list">
+            {{ range .Site.Data.images }}
+                <li class="splide__slide">
+                    <img src='{{ .image }}'>
+                    <p>{{ .description }}</p>
+                </li>
+            {{ end }}
+        </ul>
+    </div>
+    </section>
+</div>
+
+
+<script>
+  document.addEventListener( 'DOMContentLoaded', function() {
+    var splide = new Splide( '#camera-images', {
+        width: '50vw',
+        height: '80vh',
+        heightRatio: 1,
+        type: 'loop',
+    } );
+    splide.mount();
+  } );
+</script>
