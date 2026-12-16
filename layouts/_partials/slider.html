@@ -19,10 +19,21 @@
 <script>
   document.addEventListener( 'DOMContentLoaded', function() {
     var splide = new Splide( '#camera-images', {
-        width: '50vw',
-        height: '80vh',
         heightRatio: 1,
         type: 'loop',
+        width: '50vw',
+        height: '80vh',
+        breakpoints: {
+            1279: {
+                width: '80vw',
+                height: '80vh',
+            },
+            800: {
+                width: '90vw',
+                height: '90vh',
+            }
+        }
+
     } );
     splide.mount();
   } );
