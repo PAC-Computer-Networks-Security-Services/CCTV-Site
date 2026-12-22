@@ -1,0 +1,12 @@
+.services {
+    padding-top: 3em;
+}
+
+.services ul {
+    list-style-type: disc !important;
+}
+
+.services li {
+    display: list-item !important;
+    text-align: left;
+}

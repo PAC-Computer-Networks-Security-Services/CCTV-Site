@@ -29,7 +29,7 @@ style = "github-dark"
   colorScheme = "auto"
   hidecolorschemetoggle = false
 
-  customCSS = ["css/slider.css", "css/contact.css"]
+  customCSS = ["css/slider.css", "css/contact.css", "css/services.css"]
   # customSCSS = ["scss/custom.scss"]
   # customJS = ["js/custom.js"]
 

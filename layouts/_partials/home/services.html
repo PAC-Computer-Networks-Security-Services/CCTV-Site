@@ -1,0 +1,8 @@
+<div class="services">
+    <h2>Our Services</h2>
+    <ul>
+        {{ range .Site.Data.services }}
+            <li>{{ .service }}</li>
+        {{ end }}
+    </ul>
+</div>
