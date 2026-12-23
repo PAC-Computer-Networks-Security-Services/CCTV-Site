@@ -15,10 +15,10 @@ style = "github-dark"
   email = "andycasas@pacnetworksecurity.com"
   form = "https://docs.google.com/forms/d/e/1FAIpQLScnEhyK88f2TPAlkgoAowBg9_jVhDBuTu2DD8Me8LMUkY-oiQ/viewform"
   keywords = "cctv, networks, computers"
-  avatarurl = "images/avatar.jpg"
+  avatarurl = "/images/logo.png"
   #gravatar = "john.doe@example.com"
 
-  faviconSVG = "/img/favicon.svg"
+  faviconSVG = "images/logo.png"
   favicon_32 = "/img/favicon-32x32.png"
   favicon_16 = "/img/favicon-16x16.png"
 
@@ -29,7 +29,7 @@ style = "github-dark"
   colorScheme = "auto"
   hidecolorschemetoggle = false
 
-  customCSS = ["css/slider.css", "css/contact.css", "css/services.css"]
+  customCSS = ["css/slider.css", "css/contact.css", "css/services.css", "css/avatar.css"]
   # customSCSS = ["scss/custom.scss"]
   # customJS = ["js/custom.js"]
 
